@@ -1,0 +1,66 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  z-index: 1000;
+}
+
+.header-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #666;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+.header-link-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.icon-link span {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.icon-link:hover {
+  color: #333;
+}
+
+.icon-link.linkedin-link:hover {
+  color: #0077b5; /* LinkedIn blue */
+}
+
+/* Responsividade do header - esconde textos em mobile */
+@media (max-width: 768px) {
+  .icon-link span {
+    display: none;
+  }
+  
+  .header-links {
+    gap: 1rem;
+  }
+  
+  .header {
+    padding: 1rem;
+  }
+}
+
